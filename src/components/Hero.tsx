@@ -138,7 +138,8 @@ export default function Hero() {
               /* ---- IMAGE MODE ---- */
               <div className="relative w-full h-full">
                 <img
-                  src={HERO_IMAGE}
+                  src="/assets/cetak1.jpeg"
+  
                   alt="Cetak bendera berkualitas tinggi"
                   className="w-full h-full object-cover"
                   onError={(e) => {
@@ -162,11 +163,11 @@ export default function Hero() {
           </div>
 
           {/* Floating badge */}
-          <div className="absolute -bottom-4 -left-4 bg-brand-cream text-brand-dark rounded-xl px-4 py-3 shadow-xl">
+          {/* <div className="absolute -bottom-4 -left-4 bg-brand-cream text-brand-dark rounded-xl px-4 py-3 shadow-xl">
             <div className="font-display font-bold text-sm">Mulai dari</div>
             <div className="font-display font-extrabold text-xl text-brand-red">Rp 15.000</div>
             <div className="font-body text-xs text-brand-dark/60">per lembar</div>
-          </div>
+          </div> */}
 
           {/* Floating badge 2 */}
           <div className="absolute -top-4 -right-4 bg-brand-dark border border-white/20 rounded-xl px-4 py-2.5 shadow-xl">
